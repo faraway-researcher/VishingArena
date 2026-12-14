@@ -46,7 +46,3 @@ Following the tiered responsible-release policy in our Ethical Statement, artifa
   year      = {2027}
 }
 ```
-
-## Contact
-
-Jeongmin Lee — faraway@etri.re.kr
