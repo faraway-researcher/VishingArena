@@ -4,9 +4,6 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2612.01196-b31b1b)](https://arxiv.org/abs/2612.01196)
 [![License](https://img.shields.io/badge/license-TBA-lightgrey)](https://github.com/faraway-researcher/VishingArena)
 
-**Jeongmin Lee, Seung Yun, Jinxia Huang**
-Electronics and Telecommunications Research Institute (ETRI) · University of Science and Technology (UST)
-
 Official repository for our AAAI-27 paper (Special Track on AI Alignment). 📄 [Extended version on arXiv](https://arxiv.org/abs/2612.01196)
 
 <p align="center">
