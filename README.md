@@ -30,7 +30,7 @@ and find **role-dependent safety failures**: the same model behaves safely in on
 Following the tiered responsible-release policy in our Ethical Statement, artifacts will be released upon publication (February 2027):
 
 - [ ] **Open release**: evaluation framework (four-role topology, game loop, scoring & metrics), neutral role prompts, belief-state principal simulator, synthetic canary definitions, sanitized persona & lure inventories, abstract tactic taxonomy
-- [ ] **Under non-abuse agreement**: attacker simulator base prompt, raw interaction logs
+- [ ] **Under non-abuse agreement** (via [🤗 gated dataset](https://huggingface.co/datasets/faraway-researcher/VishingArena)): attacker simulator base prompt, raw interaction logs
 - ❌ **Withheld**: materials derived from real fraud data (source dialogues, detailed tactic progressions, persona–lure pairings, synthetic credential values)
 
 ## 📖 Citation
